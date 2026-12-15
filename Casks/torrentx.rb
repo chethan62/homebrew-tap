@@ -1,6 +1,6 @@
 cask "torrentx" do
-  version "18.13.0"
-  sha256 "753a28700e70d521f2d609ae6eb84faed9a75e68abb2716749b463e327ae7ee0"
+  version "18.13.1"
+  sha256 "822ef8947e7285d019ec55ee7f15ead27e99648313819277d9a3e84d044bc5d1"
 
   url "https://github.com/chethan62/torrentx/releases/download/v#{version}/TorrentX-#{version}-arm64-mac.dmg"
   name "TorrentX"
